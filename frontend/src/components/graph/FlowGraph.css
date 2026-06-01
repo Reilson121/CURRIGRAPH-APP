@@ -1,0 +1,41 @@
+.flow-container {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.flow-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flow-header h2 {
+  margin: 0;
+
+  color: white;
+
+  font-size: 28px;
+}
+
+.flow-header p {
+  margin-top: 6px;
+
+  color: #94a3b8;
+}
+
+.flow-wrapper {
+  width: 100%;
+  height: 700px;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #1e293b;
+
+  background: #0f172a;
+}

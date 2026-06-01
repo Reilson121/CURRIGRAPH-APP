@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-900 text-white antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-800;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-500 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-brand-cyan/40;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-700 border border-white/5 rounded-xl shadow-card;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 hover:border-brand-cyan/20 hover:shadow-glow-sm;
+  }
+
+  .btn-primary {
+    @apply bg-brand-cyan text-surface-900 font-semibold px-5 py-2.5 rounded-lg
+           hover:bg-brand-cyan/90 active:scale-95 transition-all duration-150
+           focus:outline-none focus:ring-2 focus:ring-brand-cyan/50;
+  }
+
+  .btn-ghost {
+    @apply text-white/60 hover:text-white hover:bg-white/5 px-4 py-2 rounded-lg
+           transition-all duration-150 font-medium;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+
+  .badge-cyan {
+    @apply badge bg-brand-cyan/15 text-brand-cyan border border-brand-cyan/20;
+  }
+
+  .badge-teal {
+    @apply badge bg-brand-teal/15 text-brand-teal border border-brand-teal/20;
+  }
+
+  .badge-orange {
+    @apply badge bg-orange-500/15 text-orange-400 border border-orange-500/20;
+  }
+
+  .badge-red {
+    @apply badge bg-red-500/15 text-red-400 border border-red-500/20;
+  }
+
+  .badge-purple {
+    @apply badge bg-purple-500/15 text-purple-400 border border-purple-500/20;
+  }
+
+  .input-field {
+    @apply w-full bg-surface-600 border border-white/10 rounded-lg px-4 py-3
+           text-white placeholder-white/30 text-sm
+           focus:outline-none focus:border-brand-cyan/60 focus:ring-1 focus:ring-brand-cyan/30
+           transition-all duration-150;
+  }
+
+  .section-title {
+    @apply font-display text-lg font-bold text-white tracking-wide;
+  }
+
+  .label {
+    @apply text-xs font-semibold text-white/40 uppercase tracking-widest;
+  }
+
+  .glow-dot {
+    @apply w-2 h-2 rounded-full bg-brand-cyan shadow-glow-cyan animate-pulse;
+  }
+}
+
+/* React Flow overrides */
+.react-flow__background {
+  background-color: transparent !important;
+}
+
+.react-flow__edge-path {
+  stroke-width: 1.5;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+
+.react-flow__controls {
+  @apply !bg-surface-700 !border-white/10 !shadow-card;
+}
+
+.react-flow__controls button {
+  @apply !bg-surface-700 !border-white/10 !text-white/60 hover:!bg-surface-600;
+}
+
+.react-flow__minimap {
+  @apply !bg-surface-800 !border-white/10;
+}
+
+/* Custom animations */
+@keyframes node-pulse {
+  0%, 100% { filter: drop-shadow(0 0 8px rgba(0,229,255,0.4)); }
+  50% { filter: drop-shadow(0 0 18px rgba(0,229,255,0.8)); }
+}
+
+.node-active {
+  animation: node-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes slide-up-fade {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slide-up-fade 0.35s ease-out both;
+}
+
+/* Stagger children */
+.stagger-children > * {
+  animation: slide-up-fade 0.35s ease-out both;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.05s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.1s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.15s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.2s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.25s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.3s; }

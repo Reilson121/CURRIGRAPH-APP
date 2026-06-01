@@ -1,0 +1,46 @@
+.bottleneck-card {
+  background: #0f172a;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  color: white;
+}
+
+.bottleneck-card h3 {
+  margin-top: 0;
+
+  margin-bottom: 20px;
+}
+
+.bottleneck-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.bottleneck-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  background: #1e293b;
+}
+
+.bottleneck-item strong {
+  color: white;
+}
+
+.bottleneck-item span {
+  color: #94a3b8;
+
+  font-size: 14px;
+}

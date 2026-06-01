@@ -1,0 +1,46 @@
+.algorithm-playback {
+  width: 320px;
+
+  background: #0f172a;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  color: white;
+}
+
+.algorithm-playback h3 {
+  margin-top: 0;
+
+  margin-bottom: 20px;
+}
+
+.playback-steps {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.step {
+  padding: 14px;
+
+  border-radius: 12px;
+
+  background: #1e293b;
+
+  color: #cbd5e1;
+}
+
+.step.active {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+}

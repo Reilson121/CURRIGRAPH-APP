@@ -1,0 +1,28 @@
+.custom-button {
+  border: none;
+
+  padding: 14px 22px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.custom-button:hover {
+  transform: translateY(-2px);
+
+  opacity: 0.95;
+}
